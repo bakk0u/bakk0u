@@ -33,7 +33,7 @@ BankLift studies who is likely to subscribe and whether outreach changes the out
 
 **Python · scikit-learn · CatBoost · EconML · DuckDB · FastAPI · React**
 
-[**View project ↗**](https://github.com/bakk0u/Banklift) · [Research paper](https://github.com/bakk0u/Banklift/blob/main/BankLift2.pdf) · [Video walkthrough](https://github.com/bakk0u/Banklift/blob/main/BankLift2.mp4)
+[**View project ↗**](https://github.com/bakk0u/Banklift) · [Research paper](https://github.com/bakk0u/Banklift/blob/main/BankLift.pdf) · [Video walkthrough](https://github.com/bakk0u/Banklift/blob/main/BankLift.mp4)
 
 ### Power Window · Electricity price planner
 
