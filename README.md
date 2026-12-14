@@ -4,6 +4,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://github.com/bakk0u/Banklift"><b>BankLift</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/bakk0u/Power-window"><b>Power Window</b></a> &nbsp; · &nbsp;
   <a href="https://github.com/bakk0u/Financial-document-research-and-analysis"><b>Financial NLP</b></a> &nbsp; · &nbsp;
   <a href="https://bakk0u.github.io/factoryguard/"><b>FactoryGuard demo ↗</b></a> &nbsp; · &nbsp;
@@ -18,6 +19,21 @@ I like being able to trace a result back to its source, whether that’s a price
 **Based in Darmstadt, Germany · Available for internships in AI/ML and data engineering.**
 
 ## Selected work
+
+### BankLift · Campaign targeting and causal inference
+
+<a href="https://github.com/bakk0u/Banklift">
+  <img src="https://raw.githubusercontent.com/bakk0u/Banklift/main/preview.png" width="100%" alt="BankLift dashboard comparing four targeting strategies at the same contact capacity">
+</a>
+
+BankLift studies who is likely to subscribe and whether outreach changes the outcome. It pairs a historical banking analysis with a separate randomized retail email trial.
+
+- On the banking holdout, logistic regression found **436 historical subscribers in 617 contact slots**, a **1.84× lift** over random selection. A prior-success rule would have found about 432.
+- In the randomized email trial, causal forest targeting had an estimated advantage of **0.10 conversions per 1,000 eligible customers** over CatBoost at 10% capacity. The 95% confidence interval ranged from **−0.80 to +1.03**.
+
+**Python · scikit-learn · CatBoost · EconML · DuckDB · FastAPI · React**
+
+[**View project ↗**](https://github.com/bakk0u/Banklift) · [Research paper](https://github.com/bakk0u/Banklift/blob/main/BankLift2.pdf) · [Video walkthrough](https://github.com/bakk0u/Banklift/blob/main/BankLift2.mp4)
 
 ### Power Window · Electricity price planner
 
